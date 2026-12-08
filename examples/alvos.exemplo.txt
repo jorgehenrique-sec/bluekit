@@ -1,0 +1,6 @@
+# Exemplo de arquivo de alvos do bluekit.
+# Um alvo por linha: host/IP (portas de gerência) ou URL (HTTP/headers/TLS).
+# Linhas com # são comentários. Troque pelos SEUS ativos autorizados.
+servidor.empresa.com.br
+192.168.0.10
+https://portal.empresa.com.br
